@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:700');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at 50% 30%, #262b3d, #14161f 70%);
+}
+
+#container {
+  color: #cfd3dc;
+  text-transform: uppercase;
+  font-size: clamp(20px, 4.5vw, 36px);
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#flip {
+  height: 45px;
+  overflow: hidden;
+}
+
+#flip > div > div {
+  color: #fff;
+  min-width: 190px;
+  padding: 4px 16px;
+  height: 45px;
+  margin-bottom: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+#flip > div:first-child {
+  animation: show 6s cubic-bezier(0.68, -0.35, 0.27, 1.35) infinite;
+}
+
+.word-a { background: #2f9ef5; }
+.word-b { background: #29c58a; }
+.word-c { background: #ff4d6d; }
+
+@keyframes show {
+  0%, 12%  { margin-top: 0; }
+  20%, 45% { margin-top: -90px; }
+  53%, 78% { margin-top: -180px; }
+  86%, 100% { margin-top: -270px; }
+}
+
+p {
+  position: fixed;
+  width: 100%;
+  bottom: 30px;
+  font-size: 12px;
+  color: #7d8190;
+  text-align: center;
+}
